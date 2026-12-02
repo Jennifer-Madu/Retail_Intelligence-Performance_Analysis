@@ -111,8 +111,8 @@ The interactive Power BI report contains four pages:
 
 ## Project Files
 
-- `Global_Superstore_Analysis.xlsx` – Excel workbook containing the cleaned dataset, pivot tables, and findings.
-- `Global_Superstore_Analysis.pbix` – Power BI report containing the interactive dashboard.
+- `Retail_Performance(Global SuperStore).xlsx` – Excel workbook containing the cleaned dataset, pivot tables, and findings.
+- `Retail_Performance (Global SuperStore).pbix` – Power BI report containing the interactive dashboard.
 
 ## Conclusion
 
